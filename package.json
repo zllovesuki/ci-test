@@ -1,0 +1,23 @@
+{
+  "name": "ci-test-runner-smoke",
+  "version": "1.0.0",
+  "description": "Minimal npm/Node.js CI smoke test repo for dependency install, internet reachability, and test execution.",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.9.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "inspect": "node ./scripts/inspect-runner.mjs",
+    "test": "npm run inspect && vitest run --reporter=verbose"
+  },
+  "dependencies": {
+    "picocolors": "1.1.1",
+    "undici": "7.24.4"
+  },
+  "devDependencies": {
+    "vitest": "4.1.0"
+  }
+}

@@ -1,0 +1,13 @@
+version: 1
+checkout:
+  depth: 1
+run:
+  workingDirectory: .
+  timeoutSeconds: 720
+  steps:
+    - name: install
+      run: npm install
+    - name: test
+      run: npm test
+    - name: build
+      run: npm run build
